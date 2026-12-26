@@ -1,3 +1,30 @@
+# Release (2026-12-21)
+
+## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/smithy-go`: v1.32.0
+  * **Feature**: Generate a SmithySchema method on modeled error types that returns the error's schema, and include the smithy.api#retryable trait (traits.Retryable) in generated schemas.
+  * **Bug Fix**: Reject empty httpLabel values during serialization instead of sending a request with a collapsed path, and stop discarding errors from writing path labels.
+
+# Release (2026-12-17)
+
+## General Highlights
+* **Bug Fix**: WriteTo on a closed request body now returns a nil error instead of io.EOF.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# Release (2026-12-16)
+
+## General Highlights
+* **Dependency Update**: Bump minimum Go version to 1.25.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/smithy-go`: v1.31.1
+  * **Bug Fix**: Fix a data race, and spans overwriting each other, when two tracing spans are started from the same context.
+  * **Bug Fix**: Fix generated deserializers for flattened lists and maps discarding earlier elements when other members are interleaved between them in the response, e.g. S3 `ListObjectVersions` dropping `Version` elements that precede a `DeleteMarker`.
+
 # Release (2026-12-15)
 
 ## General Highlights
