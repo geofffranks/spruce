@@ -85,8 +85,8 @@ github.com/aws/aws-sdk-go-v2/internal/strings
 github.com/aws/aws-sdk-go-v2/internal/sync/singleflight
 github.com/aws/aws-sdk-go-v2/internal/timeconv
 github.com/aws/aws-sdk-go-v2/internal/timeouts
-# github.com/aws/aws-sdk-go-v2/config v1.34.1
-## explicit; go 1.24
+# github.com/aws/aws-sdk-go-v2/config v1.34.3
+## explicit; go 1.25
 github.com/aws/aws-sdk-go-v2/config
 github.com/aws/aws-sdk-go-v2/config/internal/ini
 # github.com/aws/aws-sdk-go-v2/credentials v1.22.3
